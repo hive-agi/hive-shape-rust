@@ -1,0 +1,7 @@
+{:commented-out "2021",
+ :defers-but-no-workspace "2021",
+ :defers-to-workspace "2024",
+ :nothing-at-all "2021",
+ :own-edition "2018",
+ :silent-crate "2021",
+ :silent-crate-in-workspace "2024"}

@@ -1,0 +1,19 @@
+[package]
+name = "rustast"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# proc-macro2 is a DIRECT dependency solely for `span-locations`. Without that
+# feature `Span::start`, `Span::end` and `Span::byte_range` all answer zero, so
+# every extent this helper reports would be (0,0) and nothing would say so.
+[dependencies]
+proc-macro2 = { version = "1", features = ["span-locations"] }
+syn = { version = "3", features = ["full", "visit", "extra-traits", "parsing", "printing", "clone-impls"] }
+
+[[bin]]
+name = "rustast"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2

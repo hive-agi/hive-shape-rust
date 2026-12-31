@@ -1,0 +1,16 @@
+{:declaration-not-a-node [],
+ :file-to-mod-rs
+ [{:from "src.store/deep",
+   :to "src.store.deep.mod",
+   :rel :imports,
+   :line 2}],
+ :mod-rs-to-sibling
+ [{:from "src.store.deep.mod/leaf",
+   :to "src.store.deep.leaf",
+   :rel :imports,
+   :line 1}],
+ :nothing [],
+ :path-attr-dropped [],
+ :root-to-file
+ [{:from "src.lib/store", :to "src.store", :rel :imports, :line 4}],
+ :unindexed-target []}

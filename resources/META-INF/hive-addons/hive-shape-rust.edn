@@ -1,0 +1,14 @@
+{:addon/id           "hive.shape.rust"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-rust.rust-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The Rust language tier: a form vocabulary derived from syn's own type definitions, malli value objects and a rustfmt-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-rust"
+ ;; The manifest enum is :beta | :dormant | :experimental | :stable. :alpha is
+ ;; not a legal value and an addon carrying it is refused QUIETLY, with the
+ ;; reason only in :discovery-errors.
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

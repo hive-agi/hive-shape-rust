@@ -1,0 +1,7 @@
+{:lib "src",
+ :main "src",
+ :mod-rs "src/store",
+ :nested-plain "src/a/b",
+ :plain "src/store",
+ :root-main "",
+ :root-plain "top"}

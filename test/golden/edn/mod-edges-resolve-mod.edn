@@ -1,0 +1,6 @@
+{:absent nil,
+ :ambiguous nil,
+ :mod-rs "src/store/mod.rs",
+ :sibling-file "src/store.rs",
+ :under-mod-rs "src/store/deep/leaf.rs",
+ :under-stem "src/store/deep/mod.rs"}

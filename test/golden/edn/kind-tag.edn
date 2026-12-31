@@ -1,0 +1,11 @@
+{:bare :rust/fn,
+ :foreign-fn :rust/fn,
+ :impl-fn :rust/fn,
+ :item-fn :rust/fn,
+ :item-impl :rust/impl,
+ :item-mod :rust/mod,
+ :item-struct :rust/struct,
+ :item-use :rust/use,
+ :nonsense :rust/unknown,
+ :trait-fn :rust/fn,
+ :verbatim :rust/verbatim}

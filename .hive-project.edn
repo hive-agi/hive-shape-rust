@@ -1,0 +1,6 @@
+{:project-id  "hive-shape-rust"
+ :parent      "hive"
+ :description "The Rust LangTier for hive-shape: syn-derived vocabulary, rustfmt as oracle"
+ :license     "LicenseRef-MITNC-1.1"
+ :language    :clojure 
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}

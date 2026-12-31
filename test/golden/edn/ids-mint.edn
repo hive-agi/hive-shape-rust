@@ -1,0 +1,5 @@
+{:blank-module "/save",
+ :free "src.store/save",
+ :impl-block "src.store/impl:Memory",
+ :inherent "src.store/Memory.save",
+ :trait-impl "src.store/Memory#Store.save"}

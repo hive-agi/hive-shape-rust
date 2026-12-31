@@ -1,0 +1,18 @@
+/local.deps.edn
+/.cpcache/
+/target/
+/.clj-kondo/
+/.lsp/
+
+# Cargo build output, anywhere in the tree. The golden crate under
+# test/golden/rustmod builds in place.
+target/
+Cargo.lock
+
+# Compiled helper. BUILT FROM resources/rustast/src, compiled on first use
+# into ~/.cache/hive-shape-rust keyed by its own digest. Committing it would
+# ship a host-specific binary that the digest cache then ignores.
+/resources/rustast/target/
+
+# nREPL writes this when a session is spawned in the project.
+.nrepl-port
