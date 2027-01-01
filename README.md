@@ -1,5 +1,14 @@
 # hive-shape-rust
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-rust.svg)](https://clojars.org/io.github.hive-agi/hive-shape-rust)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-rust)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-rust/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-rust/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-rust/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The **Rust language tier** for [hive-shape](https://github.com/hive-agi/hive-shape): a form vocabulary
 derived from `syn`'s own type definitions, malli value objects, and a renderer
 verified against `rustfmt` as an oracle.
